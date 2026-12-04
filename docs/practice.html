@@ -48,6 +48,88 @@
 .section{margin-top:25px}.section-title{font:normal 24px Georgia,serif;letter-spacing:-.025em;margin:0 0 12px}.bridge{background:#e8f3fb;border:1px solid #b9d6ea;border-radius:18px;padding:24px;margin-top:20px}.bridge h3{font:normal 25px Georgia,serif;margin:5px 0 8px}.bridge p,.muted{font-size:12px;color:#5e819b;line-height:1.65}.bridge-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:18px 0}.bridge-step{background:white;border:1px solid #cadfec;padding:13px;border-radius:10px;color:#4a6d87;font-size:12px}.bridge-step b{display:block;color:var(--ink);margin-bottom:5px}.import-error{border:1px solid #e2bcb5;background:#fbece8;color:#934333;font-size:12px;padding:12px;border-radius:10px;margin-top:10px;white-space:pre-wrap}.tiny{font-size:11px;color:#678aa2}.hidden{display:none!important}.tabrow{display:flex;border-bottom:1px solid var(--line);overflow-x:auto;gap:10px}.tab{border:0;border-bottom:3px solid transparent;background:none;color:#67849b;font-size:12px;font-weight:800;padding:11px 9px 14px;white-space:nowrap}.tab[aria-selected="true"]{color:var(--blue-deep);border-color:var(--yellow)}.review-text{padding:24px;min-height:145px;border:1px solid var(--line);border-radius:13px;background:#fcfdff;white-space:pre-wrap;font:normal 21px/1.75 Georgia,serif}.review-text .edit{border:0;background:transparent;color:inherit;font:inherit;cursor:pointer;padding:1px;text-align:left;border-radius:4px}.review-text .edit.selected{outline:2px solid var(--yellow);outline-offset:2px}.review-text del{color:var(--red);background:var(--red-bg);padding:2px 3px;text-decoration-thickness:1.5px}.review-text ins{text-decoration:none;color:var(--green);background:var(--green-bg);padding:2px 3px;font-weight:700}.explain{padding:17px 19px;background:var(--blue-light);border:1px solid var(--line);border-radius:12px;margin:14px 0 22px}.explain strong{font-size:12px}.explain p{font-size:13px;margin:5px 0 0;color:#526f86}.feedback-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.mini{border:1px solid var(--line);border-radius:13px;padding:18px;background:#fff}.mini h3{font-size:13px;margin:0 0 12px}.mini p{color:#56768e;font-size:12px;line-height:1.7}.phrase-en{font-size:12px;color:#6d8aa1}.phrase-sv{font-size:16px;font-weight:700;color:var(--blue-deep);margin:6px 0 13px}.small-list{padding:0;list-style:none;margin:9px 0}.small-list li{padding:9px 0;border-top:1px solid #e5eef5;font-size:12px;color:#56768e}.small-list li strong{color:var(--ink)}.review-strength{border-radius:11px;background:var(--yellow-soft);padding:14px 17px;font-size:13px;color:#6c5918;margin:0 0 20px}.revise{margin-top:24px;border-top:1px solid var(--line);padding-top:20px}.diff-compare{margin-top:15px;display:grid;grid-template-columns:1fr 1fr;gap:12px}.compare-box{background:#f6f9fc;border:1px solid var(--line);padding:14px;border-radius:11px;font-size:12px;white-space:pre-wrap;max-height:190px;overflow:auto}.compare-box h4{margin:0 0 8px;color:var(--blue-deep)}.history-list{display:grid;gap:12px}.history-item{padding:18px;border:1px solid var(--line);border-radius:12px;background:white}.history-item h3{font-size:15px;margin:6px 0}.history-item p{font-size:12px;color:#597a93;margin:7px 0 14px;white-space:pre-wrap}.history-buttons{display:flex;gap:7px;flex-wrap:wrap}.notebook-entry{padding:13px;border-bottom:1px solid var(--line)}.notebook-entry small{color:#6c8aa1}.notebook-entry strong{display:block;color:var(--blue-deep);font-size:16px;margin:4px 0}.recall-area{padding:24px;background:#e8f3fb;border-radius:15px;border:1px solid var(--line);margin:18px 0}.recall-en{font:normal 24px Georgia,serif;margin:13px 0}.recall-answer{width:100%;min-height:70px;resize:vertical;border:1px solid #bcd8e9;border-radius:10px;padding:11px}.recall-reveal{background:white;border:1px solid var(--line);padding:16px;border-radius:12px;margin-top:13px}.alert{border:1px solid #e2bcb5;border-radius:11px;background:#fbece8;color:#934333;padding:12px;font-size:12px}.notification{position:fixed;bottom:23px;right:23px;background:var(--blue-deep);color:white;border-radius:11px;padding:13px 18px;font-size:12px;box-shadow:0 10px 30px #0002;z-index:99;max-width:340px;opacity:0;transform:translateY(12px);transition:.2s;pointer-events:none}.notification.show{opacity:1;transform:translateY(0)}
 @media(max-width:1110px){.columns{grid-template-columns:1fr}.sidecards{grid-template-columns:1fr 1fr}}@media(max-width:730px){.shell{display:block}.sidebar{padding:14px 18px;gap:10px}.sidebar-note,.side-title{display:none}.brand-mark{width:37px;height:37px}.sidelinks{display:flex;gap:5px;flex-wrap:wrap}.side-link{width:auto;margin:0;font-size:11px;padding:9px 10px}.top{padding:15px 20px;min-height:54px}.container{padding:30px 18px 65px}.lead-title{font-size:43px}.columns,.sidecards,.feedback-grid,.bridge-steps,.diff-compare{grid-template-columns:1fr}.card-head,.card-body,.footer{padding:20px}.footer{align-items:stretch}.footer .buttons{width:100%}.btn{white-space:normal}.text-area{min-height:240px}.bridge{padding:17px}.side-link span{font-size:14px}}
 </style>
+<style id="strips-theme">
+/* Strips theme: visual logic from the LinkedIn "strips direction" canvas.
+   Black and white, one brick-red accent, Helvetica Neue, tilted solid strips for headings,
+   bordered boxes with hard offset shadows, light dot grid. Reading areas stay untilted. */
+:root{--ink:#000;--paper:#fff;--accent:#A8423A;--dot:#C4C4C4;--hard:6px 6px 0 #000;--hard-lg:10px 10px 0 #000;
+--blue:#000;--blue-deep:#000;--blue-light:#fff;--yellow:#A8423A;--yellow-soft:#fff;--muted:#444;--pale:#fff;--line:#000;--shadow:none}
+body{background:radial-gradient(var(--dot) 1.5px,transparent 1.8px) 0 0/16px 16px,#fff;color:#000;font:15px/1.6 "Helvetica Neue",Helvetica,Arial,sans-serif}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* Sidebar: black ground, white strip brand */
+.sidebar{background:#000;border-right:4px solid #000}
+.brand-mark{background:#fff;color:#000;border-radius:0;font:700 24px "Helvetica Neue",Helvetica,Arial,sans-serif;transform:rotate(-3deg);box-shadow:4px 4px 0 var(--accent)}
+.brand strong{font-weight:700;letter-spacing:-.01em}.brand small,.side-title,.sidebar-note{color:#bdbdbd}
+.side-link{border-radius:0;color:#fff;border:2px solid transparent}.side-link:hover{background:#1c1c1c}
+.side-link.active{background:#fff;color:#000;border-color:#fff;transform:rotate(-1deg);box-shadow:4px 4px 0 var(--accent)}
+.sidebar-note{border-top:2px solid #fff}.sidebar-note span[style]{color:#fff!important}
+
+/* Top bar */
+.top{background:#fff;border-bottom:3px solid #000}.crumb,.eyebrow,.small-caps,.field-label{color:#000;letter-spacing:.12em}
+.dot{background:var(--accent);border-radius:0}.top-note{color:#000}
+
+/* Headline as strips */
+.lead-title{font:700 clamp(34px,4.4vw,60px)/1.12 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:-.01em;margin:18px 0 28px;display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.lead-title .strip{display:inline-block;background:#000;color:#fff;padding:4px 20px;transform:rotate(-1.5deg)}
+.lead-title .strip.alt{background:var(--accent);transform:rotate(1deg);box-shadow:var(--hard)}
+.lead-title em{font-style:normal;font-weight:700;color:inherit}
+.lead-desc{color:#222}
+.stat{border:2px solid #000;border-radius:0;background:#fff;color:#000;box-shadow:4px 4px 0 #000}.stat b{color:var(--accent)}
+
+/* Cards: bordered, hard shadow, no tilt so writing stays calm */
+.card{border:3px solid #000;border-radius:0;box-shadow:var(--hard-lg)}
+.card-head,.footer{border-color:#000}.card-head{border-bottom-width:3px}.footer{background:#fff;border-top:3px solid #000}
+.card-head h2{font:700 26px/1.15 "Helvetica Neue",Helvetica,Arial,sans-serif;display:inline-block;background:#000;color:#fff;padding:2px 14px;transform:rotate(-1deg);margin:8px 0 2px}
+.step{border-radius:0;border:2px solid #000;background:#fff;color:#000}
+.select,.text-area,.short-area,.recall-answer{border:2px solid #000;border-radius:0;color:#000}
+.text-area,.review-text{font:400 20px/1.75 "Helvetica Neue",Helvetica,Arial,sans-serif}
+.text-area::placeholder{color:#777}
+.task{background:#fff;border:2px solid #000;border-radius:0;color:#222}.task b{color:#000}
+.editor-meta,.tiny,.muted,.summary-note{color:#444}
+
+/* Buttons */
+.btn{border:2px solid #000;border-radius:0;background:#fff;color:#000;box-shadow:4px 4px 0 #000;transition:transform .08s,box-shadow .08s}
+.btn:hover{background:#fff;transform:translate(-1px,-1px);box-shadow:5px 5px 0 #000}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 #000}
+.btn.primary{background:#000;border-color:#000;color:#fff}.btn.primary:hover{background:#000}
+.btn.yellow{background:var(--accent);border-color:#000;color:#fff}.btn.yellow:hover{background:var(--accent)}
+
+/* Side cards */
+.tipcard{background:#fff;border:3px solid #000;border-radius:0;box-shadow:var(--hard)}
+.tipcard.highlight{background:#000;color:#fff;transform:rotate(-1deg)}.tipcard.highlight p,.tipcard.highlight .small-caps{color:#fff}
+.tipcard h3{font-size:17px}.tipcard p,.bullets{color:#222}.tipline{border-top:2px solid #000}
+
+/* Review: corrected text stays the most prominent, untilted */
+.tabrow{border-bottom:3px solid #000}.tab{color:#555}.tab[aria-selected="true"]{color:#000;border-color:var(--accent)}
+.review-text{border:3px solid #000;border-radius:0;background:#fff;font-size:22px}
+.review-text del{background:#F3DEDB;color:#7E2F28}
+.review-text ins{background:#000;color:#fff;font-weight:700}
+.review-text .edit.selected{outline:3px solid var(--accent)}
+.explain{background:#fff;border:2px solid #000;border-radius:0;box-shadow:4px 4px 0 #000}.explain p{color:#222}
+
+/* Vocabulary you needed: the red strip moment */
+.vocab-priority{background:#fff;border:3px solid #000;border-radius:0;box-shadow:var(--hard-lg)}
+.vocab-priority h3,.phrases-secondary h3,.section-title,.bridge h3{font:700 24px/1.2 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:-.01em}
+.vocab-priority h3{display:inline-block;background:var(--accent);color:#fff;padding:2px 14px;transform:rotate(1deg);box-shadow:5px 5px 0 #000}
+.vocab-priority .eyebrow{color:#000}
+.vocab-item{border:2px solid #000;border-radius:0;background:#fff}
+.vocab-item .meaning,.vocab-item .context{color:#444}.vocab-item .translation{color:#000}
+.phrases-secondary h3{display:inline-block;background:#000;color:#fff;padding:2px 14px;transform:rotate(-1deg)}
+.phrase-list .notebook-entry,.notebook-entry{border:2px solid #000;border-radius:0;background:#fff}
+.notebook-entry strong,.phrase-sv,.compare-box h4{color:#000}.notebook-entry small,.phrase-en{color:#444}.alternatives-disclosure summary,.comparison-disclosure summary{color:#000}
+.alternatives-disclosure{border-top:2px solid #000;color:#222}.alternatives-disclosure[open]{border-radius:0;background:#fff;border:2px solid #000}
+.small-list li{border-top:1px solid #000;color:#222}.small-list li strong{color:#000}
+.quiet-strength{color:#222}.revise{border-top:3px solid #000}
+.compare-box,.history-item,.recall-reveal,.mini,.bridge-step{border:2px solid #000;border-radius:0;background:#fff;color:#222}
+.history-item p{color:#222}
+.bridge,.recall-area{background:#fff;border:3px solid #000;border-radius:0;box-shadow:var(--hard)}
+.recall-en{font:700 24px "Helvetica Neue",Helvetica,Arial,sans-serif}
+.alert,.import-error{border:2px solid var(--accent);border-radius:0;background:#fff;color:var(--accent)}
+.notification{background:#000;border-radius:0;box-shadow:5px 5px 0 var(--accent)}
+@media(prefers-reduced-motion:reduce){.btn{transition:none}}
+@media(max-width:730px){.card,.vocab-priority{box-shadow:5px 5px 0 #000}.lead-title .strip{padding:4px 12px}.tipcard.highlight{transform:none}}
+</style>
 </head>
 <body>
 <div class="shell">
@@ -60,7 +142,7 @@
   <header class="top"><div class="crumb" id="crumb">YOUR WORKSPACE / WRITING</div><div class="top-note"><i class="dot"></i><span id="connectionState">Interactive demo · no AI calls</span></div></header>
   <main class="container">
    <div class="eyebrow" id="eyebrow">PERSONAL SWEDISH PRACTICE · V1</div>
-   <h1 class="lead-title" id="headline">Find the words.<br><em>Make them yours.</em></h1>
+   <h1 class="lead-title" id="headline"><span class="strip">Find the words.</span><span class="strip alt"><em>Make them yours.</em></span></h1>
    <p class="lead-desc" id="intro">Explore how in-text corrections, vocabulary, and repetition work using a prepared Swedish example. Your own drafts are saved in this browser.</p>
    <div class="stats" id="stats"><div class="stat"><b id="statAttempts">0</b> reviewed attempts</div><div class="stat"><b id="statRevisions">0</b> revised attempts</div><div class="stat"><b id="statPhrases">0</b> saved expressions</div></div>
 
@@ -192,7 +274,7 @@ function save(){try{localStorage.setItem(KEY,JSON.stringify(state));return true}
 function toast(message){const node=$('notification');node.textContent=message;node.classList.add('show');clearTimeout(window.__noticeTimer);window.__noticeTimer=setTimeout(()=>node.classList.remove('show'),3500)}
 function wordCount(s){return s.trim()?s.trim().split(/\s+/).length:0}
 function updateStats(){$('statAttempts').textContent=state.sessions.length;$('statRevisions').textContent=state.sessions.filter(x=>(x.revision||'').trim()).length;$('statPhrases').textContent=state.notebook.length}
-function nav(view){['write','review','history','notebook'].forEach(x=>$(x+'-view').classList.toggle('hidden',x!==view));['write','history','notebook'].forEach(x=>{const el=$('nav-'+x);if(el)el.classList.toggle('active',x===view)});$('stats').classList.toggle('hidden',view==='review');const data={write:['YOUR WORKSPACE / WRITING','PERSONAL SWEDISH PRACTICE · V1','Find the words.<br><em>Make them yours.</em>','Try a prepared writing example, inspect corrections in place, and recall the words later. You can also save your own drafts for future development.'],review:['YOUR WORKSPACE / FEEDBACK','YOUR ORIGINAL WORDS, YOUR NEXT ATTEMPT','See what changed.<br><em>Learn why.</em>','Explore the corrections, save useful vocabulary, then practise retrieving it later.'],history:['YOUR WORKSPACE / HISTORY','PERSONAL PRACTICE HISTORY','Every attempt<br><em>counts.</em>','Compare what you wrote, what you learned, and how you expressed it the second time.'],notebook:['YOUR WORKSPACE / NOTEBOOK','FROM PASSIVE TO ACTIVE VOCABULARY','Find the words<br><em>again.</em>','Remembering an expression later is the real test, not saving it to a list.']}[view];$('crumb').textContent=data[0];$('eyebrow').textContent=data[1];$('headline').innerHTML=data[2];$('intro').textContent=data[3];updateStats();window.scrollTo({top:0,behavior:'smooth'})}
+function nav(view){['write','review','history','notebook'].forEach(x=>$(x+'-view').classList.toggle('hidden',x!==view));['write','history','notebook'].forEach(x=>{const el=$('nav-'+x);if(el)el.classList.toggle('active',x===view)});$('stats').classList.toggle('hidden',view==='review');const data={write:['YOUR WORKSPACE / WRITING','PERSONAL SWEDISH PRACTICE · V1','<span class="strip">Find the words.</span><span class="strip alt"><em>Make them yours.</em></span>','Try a prepared writing example, inspect corrections in place, and recall the words later. You can also save your own drafts for future development.'],review:['YOUR WORKSPACE / FEEDBACK','YOUR ORIGINAL WORDS, YOUR NEXT ATTEMPT','<span class="strip">See what changed.</span><span class="strip alt"><em>Learn why.</em></span>','Explore the corrections, save useful vocabulary, then practise retrieving it later.'],history:['YOUR WORKSPACE / HISTORY','PERSONAL PRACTICE HISTORY','<span class="strip">Every attempt</span><span class="strip alt"><em>counts.</em></span>','Compare what you wrote, what you learned, and how you expressed it the second time.'],notebook:['YOUR WORKSPACE / NOTEBOOK','FROM PASSIVE TO ACTIVE VOCABULARY','<span class="strip">Find the words</span><span class="strip alt"><em>again.</em></span>','Remembering an expression later is the real test, not saving it to a list.']}[view];$('crumb').textContent=data[0];$('eyebrow').textContent=data[1];$('headline').innerHTML=data[2];$('intro').textContent=data[3];updateStats();window.scrollTo({top:0,behavior:'smooth'})}
 function renderPrompt(){$('writingTask').innerHTML='<b>'+esc(prompts[state.context].title)+'</b>'+esc(prompts[state.context].prompt);$('context').value=state.context}
 function syncDraft(){$('draft').value=state.draft;$('wordCount').textContent=wordCount(state.draft)+' words';$('draftStatus').textContent=state.draft.trim()?'DRAFT SAVED':'NOT STARTED';}
 function parseResponse(raw,text){
