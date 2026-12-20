@@ -104,11 +104,11 @@ All lessons have: **(a) everyday micro-interaction, (b) realistic main conversat
 - Optional writing: Describe a café situation; turn a direct request into three polite versions.
 
 **L02 — Arriving, checking in and making first impressions**
-- Everyday scene: Arrive at an office interview, speak to reception, find the right floor, greet the interviewer, navigate brief small talk.
+- Everyday scene: Arrive for a first client meeting or a first day at a new workplace, speak to reception, find the right floor, greet your contact, navigate brief small talk.
 - Conversation: Introduce yourself, handle being early/late, explain who you're meeting, discuss the journey without overexplaining.
 - Main writing: A natural message confirming attendance and a brief arrival message (80–120 words total).
 - Correspondence: An email about a slight delay and a polite acknowledgement of directions.
-- Mimic/retrieval: *Jag ska träffa ...*; *Jag är här för en intervju*; *Tack för att jag fick komma.*
+- Mimic/retrieval: *Jag ska träffa ...*; *Jag har ett möte med ...*; *Tack för att jag fick komma.*
 - Optional writing: A 5-sentence first-impression script; email asking where to check in.
 
 **L03 — Meeting people, small talk and follow-up**
