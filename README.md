@@ -2,7 +2,7 @@
 
 **An instruction-driven AI language-learning prototype built around writing, realistic conversations, track-changes-style editing and active vocabulary retrieval.**
 
-This project explores how a language coach can help adult learners turn *passive understanding* into *spontaneous communication*, especially in job interviews, workplace conversations and contemporary-art writing.
+This project explores how a language coach can help adult learners turn *passive understanding* into *spontaneous communication* in professional Swedish: workplace emails and meetings, marketing and product work, contemporary-art writing, everyday exchanges at work and job interviews.
 
 [Explore the case-study demo](docs/index.html) · [Read the skill instructions](SKILL.md) · [View the 24-lesson course](references/COURSE_PLAN.md)
 
@@ -19,7 +19,7 @@ A reusable AI coaching workflow, expressed as a portable `SKILL.md` plus support
 3. **Explain contextually:** give thorough grammar, word-order, vocabulary and register feedback, without turning every lesson into a grammar lecture.
 4. **Model and mimic:** offer adaptable sentences that the learner rewrites using their own content.
 5. **Activate vocabulary:** track missing words and recurring patterns, then revisit them in later sessions.
-6. **Stay practical:** combine job interviews, business/marketing/product communication, contemporary art and tiny everyday interactions.
+6. **Stay practical:** combine workplace emails and meetings, business/marketing/product communication, contemporary art, tiny everyday interactions and job interviews.
 
 ## The learning experience
 

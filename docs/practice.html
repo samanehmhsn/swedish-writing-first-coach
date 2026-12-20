@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<meta name="description" content="Write Your Way personal practice prototype — Swedish writing, feedback and active recall." />
-<title>Write Your Way · Personal Practice</title>
+<meta name="description" content="Write Your Way: a Swedish writing coach for practising the right words at work. Emails, meetings, marketing and product work, art texts and everyday exchanges, with visible corrections and active recall." />
+<title>Write Your Way · Professional Swedish practice</title>
 <style>
 :root{--blue:#00559b;--blue-deep:#003d70;--blue-light:#eaf3fa;--yellow:#ffce00;--yellow-soft:#fff5c8;--ink:#163a57;--muted:#65829b;--pale:#f5f8fc;--white:#fff;--line:#d7e5ef;--red:#9d493a;--red-bg:#faeae6;--green:#1a6a55;--green-bg:#def3e8;--shadow:0 18px 54px rgba(0,60,110,.055)}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--pale);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}a{color:inherit}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}button:disabled{opacity:.6;cursor:default}
@@ -134,16 +134,16 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 <body>
 <div class="shell">
  <aside class="sidebar">
-  <a class="brand" href="prototype.html"><span class="brand-mark">w.</span><span><strong>Write Your<br>Way.</strong><small>PERSONAL FLUENCY STUDIO</small></span></a>
+  <a class="brand" href="prototype.html"><span class="brand-mark">w.</span><span><strong>Write Your<br>Way.</strong><small>PROFESSIONAL SWEDISH STUDIO</small></span></a>
   <div class="sidegroup"><p class="side-title">YOUR PRACTICE</p><div class="sidelinks"><button class="side-link active" id="nav-write" type="button"><span>✎</span>Write</button><button class="side-link" id="nav-history" type="button"><span>▣</span>My attempts</button><button class="side-link" id="nav-notebook" type="button"><span>▤</span>Notebook</button><a class="side-link" href="prototype.html"><span>↗</span>Original demo</a></div></div>
   <div class="sidebar-note"><strong>One learner. One useful habit.</strong>Write in Swedish, learn from visible corrections, then try to find the same words again without looking.<br><br><span style="color:#ffdf62">Interactive example · no API key or credits</span></div>
  </aside>
  <div class="main">
   <header class="top"><div class="crumb" id="crumb">YOUR WORKSPACE / WRITING</div><div class="top-note"><i class="dot"></i><span id="connectionState">Interactive demo · no AI calls</span></div></header>
   <main class="container">
-   <div class="eyebrow" id="eyebrow">PERSONAL SWEDISH PRACTICE · V1</div>
+   <div class="eyebrow" id="eyebrow">PROFESSIONAL SWEDISH PRACTICE · V1</div>
    <h1 class="lead-title" id="headline"><span class="strip">Find the words.</span><span class="strip alt"><em>Make them yours.</em></span></h1>
-   <p class="lead-desc" id="intro">Explore how in-text corrections, vocabulary, and repetition work using a prepared Swedish example. Your own drafts are saved in this browser.</p>
+   <p class="lead-desc" id="intro">Swedish for the work you actually do: emails, meetings, briefs, art texts and the small talk in between. Try a prepared example, see the corrections in place, and recall the words later. Your own drafts are saved in this browser.</p>
    <div class="stats" id="stats"><div class="stat"><b id="statAttempts">0</b> reviewed attempts</div><div class="stat"><b id="statRevisions">0</b> revised attempts</div><div class="stat"><b id="statPhrases">0</b> saved expressions</div></div>
 
    <section id="write-view">
@@ -152,8 +152,8 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
       <div class="card-head"><div><div class="eyebrow">01 / WRITE FIRST</div><h2>Your own Swedish</h2></div><div class="step" id="draftStatus">NOT STARTED</div></div>
       <div class="card-body">
        <label class="field-label" for="context">Choose a situation</label>
-       <select class="select" id="context"><option value="free">Free writing — choose your own topic</option><option value="interview">Job interview — handle a difficult question</option><option value="workplace">Workplace — explain a recommendation</option><option value="everyday">Everyday life — ask for help naturally</option><option value="art">Contemporary art — describe your practice</option></select>
-       <div class="task" id="writingTask"><b>Write about something you actually want to say.</b>An email, an opinion, a story, an artist statement, or a professional explanation. No perfect words required.</div>
+       <select class="select" id="context"><option value="email">Work email: follow up after a meeting</option><option value="meeting">Meeting: disagree politely and propose a compromise</option><option value="workplace">Marketing and product: question a brief</option><option value="art">Art text: explain a choice in your work</option><option value="everyday">Everyday exchange: ask for help naturally</option><option value="interview">Job interview: handle a difficult question</option><option value="free">Free writing: choose your own topic</option></select>
+       <div class="task" id="writingTask"><b>Follow up after a meeting.</b>You met a colleague from another team yesterday. Write a short email that thanks them, sends the presentation you discussed and asks them to get back to you with questions before Friday.</div>
        <label class="field-label" for="draft">YOUR FIRST ATTEMPT</label>
        <textarea id="draft" class="text-area" spellcheck="false" placeholder="Skriv på svenska här… Use [English words] whenever you get stuck."></textarea>
        <div class="editor-meta"><span id="wordCount">0 words</span><span id="saveStatus">Your draft stays in this browser</span></div>
@@ -203,15 +203,37 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 const $=id=>document.getElementById(id), esc=s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const KEY='writeYourWay.personalPractice.v1';
 const prompts={
- free:{title:'Write about something you actually want to say.',prompt:'An email, an opinion, a story, an artist statement, or a professional explanation. Use [English] for anything you cannot retrieve.'},
+ email:{title:'Follow up after a meeting.',prompt:'You met a colleague from another team yesterday. Write a short email that thanks them, sends the presentation you discussed and asks them to get back to you with questions before Friday. Use [English] for anything you cannot retrieve.'},
+ meeting:{title:'Disagree politely in a meeting',prompt:'In the weekly meeting, a colleague suggests launching two weeks earlier than planned. You think the team will not have time to test properly. Acknowledge their reason, explain your concern and propose a compromise.'},
+ free:{title:'Write about something you actually want to say.',prompt:'A work email, a meeting update, a brief, an artist statement, an opinion or a story. Use [English] for anything you cannot retrieve.'},
  interview:{title:'A more challenging interview question',prompt:'A hiring manager asks: “Tell me about a time you challenged a decision. How did you explain your position, and what happened next?” Give a specific example in Swedish; do not worry about perfect wording.'},
- workplace:{title:'Explain a recommendation to a colleague',prompt:'Your team wants to launch a campaign immediately. You think the brief is missing important information. In Swedish, explain what you would ask first and why.'},
+ workplace:{title:'Question a brief before a launch',prompt:'Your team wants to launch a campaign immediately. You think the brief is missing important information. In Swedish, explain what you would ask first and why.'},
  everyday:{title:'An everyday request that becomes complicated',prompt:'You ask someone at a café to keep an eye on your bag. They say they have to leave in a minute. Respond naturally and propose another solution.'},
  art:{title:'Explain a choice in your artistic work',prompt:'A curator asks why you chose a particular material or medium. Explain the decision and what it contributes to the viewer’s experience, without making the description unnecessarily complicated.'}
 };
 
 /** Prepared examples are explicitly non-AI demonstration material. */
 const demos={
+ email:{
+  text:'Hej Anna! Tack för mötet igår. Bifogat finns presentationen som vi pratade om. Om du har frågor, du kan [let me know] innan fredag. Jag vill att vi har en tydlig plan för nästa vecka.',
+  feedback:{strength:'Your email has a clear purpose, a friendly opening and a concrete deadline.',
+   edits:[
+    {original:'du kan',replacement:'kan du',category:'Word order',explanation:'When a clause starting with om comes first, the verb comes next in the main clause: Om du har frågor, kan du…',occurrence:1},
+    {original:'[let me know]',replacement:'höra av dig',category:'Missing vocabulary',explanation:'Höra av sig means to get in touch or let someone know. It is the standard phrase in work emails.',occurrence:1}
+   ],alternatives:[{original:'Tack för mötet igår.',suggestion:'Tack för ett bra möte igår.',note:'A slightly warmer and very common way to open a follow-up email.'}],
+   vocabulary:[{english:'To get in touch / let me know',swedish:'Att höra av sig',context:'Hör av dig om du har frågor.'},{english:'Attached',swedish:'Bifogad / bifogat',context:'Bifogat finns presentationen.'}],
+   phrases:[{english:'Please find attached…',swedish:'Bifogat finns…'},{english:'Let me know if you have any questions.',swedish:'Hör gärna av dig om du har några frågor.'}],recurringCandidates:[]}
+ },
+ meeting:{
+  text:'Jag förstår varför ni vill lansera tidigare. Men jag är orolig att vi inte hinner testa ordentligt. Därför jag tycker att vi kan [compromise] och lansera för en mindre grupp först.',
+  feedback:{strength:'You acknowledged the other view before disagreeing and ended with a concrete proposal.',
+   edits:[
+    {original:'Därför jag tycker',replacement:'Därför tycker jag',category:'Word order',explanation:'When därför starts the sentence, the verb comes second: Därför tycker jag…',occurrence:1},
+    {original:'[compromise]',replacement:'kompromissa',category:'Missing vocabulary',explanation:'Kompromissa is the verb for meeting someone halfway.',occurrence:1}
+   ],alternatives:[{original:'Men jag är orolig',suggestion:'Samtidigt är jag orolig',note:'Samtidigt softens the disagreement, which often works well in Swedish meetings.'}],
+   vocabulary:[{english:'To compromise',swedish:'Att kompromissa',context:'Kan vi kompromissa?'},{english:'To have time to',swedish:'Att hinna',context:'Vi hinner inte testa ordentligt.'}],
+   phrases:[{english:'I understand why…, but…',swedish:'Jag förstår varför…, men…'},{english:'Could we meet halfway?',swedish:'Kan vi mötas halvvägs?'}],recurringCandidates:[]}
+ },
  free:{
   text:'Idag jag träffade en vän och vi pratade om en ny idé. Jag [wanted to explain] varför det är viktig för mig.',
   feedback:{strength:'You connected an event with an idea and expressed why it matters to you.',
@@ -267,14 +289,14 @@ const demos={
    phrases:[{english:'My practice explores…',swedish:'Min praktik undersöker…'},{english:'I want the visitor to be able to…',swedish:'Jag vill att besökaren ska kunna…'}],recurringCandidates:[]}
  }
 };
-function defaults(){return {draft:'',context:'free',sessions:[],notebook:[]}}
+function defaults(){return {draft:'',context:'email',sessions:[],notebook:[]}}
 function load(){try{const raw=JSON.parse(localStorage.getItem(KEY)||'{}');return {...defaults(),...raw,sessions:Array.isArray(raw.sessions)?raw.sessions:[],notebook:Array.isArray(raw.notebook)?raw.notebook:[]}}catch{return defaults()}}
 const state=load();let activeId=null,tab='tracked',recallIndex=0,selectedEdit=-1;
 function save(){try{localStorage.setItem(KEY,JSON.stringify(state));return true}catch(e){toast('Browser storage is unavailable or full. Export your work.');return false}}
 function toast(message){const node=$('notification');node.textContent=message;node.classList.add('show');clearTimeout(window.__noticeTimer);window.__noticeTimer=setTimeout(()=>node.classList.remove('show'),3500)}
 function wordCount(s){return s.trim()?s.trim().split(/\s+/).length:0}
 function updateStats(){$('statAttempts').textContent=state.sessions.length;$('statRevisions').textContent=state.sessions.filter(x=>(x.revision||'').trim()).length;$('statPhrases').textContent=state.notebook.length}
-function nav(view){['write','review','history','notebook'].forEach(x=>$(x+'-view').classList.toggle('hidden',x!==view));['write','history','notebook'].forEach(x=>{const el=$('nav-'+x);if(el)el.classList.toggle('active',x===view)});$('stats').classList.toggle('hidden',view==='review');const data={write:['YOUR WORKSPACE / WRITING','PERSONAL SWEDISH PRACTICE · V1','<span class="strip">Find the words.</span><span class="strip alt"><em>Make them yours.</em></span>','Try a prepared writing example, inspect corrections in place, and recall the words later. You can also save your own drafts for future development.'],review:['YOUR WORKSPACE / FEEDBACK','YOUR ORIGINAL WORDS, YOUR NEXT ATTEMPT','<span class="strip">See what changed.</span><span class="strip alt"><em>Learn why.</em></span>','Explore the corrections, save useful vocabulary, then practise retrieving it later.'],history:['YOUR WORKSPACE / HISTORY','PERSONAL PRACTICE HISTORY','<span class="strip">Every attempt</span><span class="strip alt"><em>counts.</em></span>','Compare what you wrote, what you learned, and how you expressed it the second time.'],notebook:['YOUR WORKSPACE / NOTEBOOK','FROM PASSIVE TO ACTIVE VOCABULARY','<span class="strip">Find the words</span><span class="strip alt"><em>again.</em></span>','Remembering an expression later is the real test, not saving it to a list.']}[view];$('crumb').textContent=data[0];$('eyebrow').textContent=data[1];$('headline').innerHTML=data[2];$('intro').textContent=data[3];updateStats();window.scrollTo({top:0,behavior:'smooth'})}
+function nav(view){['write','review','history','notebook'].forEach(x=>$(x+'-view').classList.toggle('hidden',x!==view));['write','history','notebook'].forEach(x=>{const el=$('nav-'+x);if(el)el.classList.toggle('active',x===view)});$('stats').classList.toggle('hidden',view==='review');const data={write:['YOUR WORKSPACE / WRITING','PROFESSIONAL SWEDISH PRACTICE · V1','<span class="strip">Find the words.</span><span class="strip alt"><em>Make them yours.</em></span>','Swedish for the work you actually do: emails, meetings, briefs, art texts and the small talk in between. Try a prepared example, see the corrections in place, and recall the words later. Your own drafts are saved in this browser.'],review:['YOUR WORKSPACE / FEEDBACK','YOUR ORIGINAL WORDS, YOUR NEXT ATTEMPT','<span class="strip">See what changed.</span><span class="strip alt"><em>Learn why.</em></span>','Explore the corrections, save useful vocabulary, then practise retrieving it later.'],history:['YOUR WORKSPACE / HISTORY','PERSONAL PRACTICE HISTORY','<span class="strip">Every attempt</span><span class="strip alt"><em>counts.</em></span>','Compare what you wrote, what you learned, and how you expressed it the second time.'],notebook:['YOUR WORKSPACE / NOTEBOOK','FROM PASSIVE TO ACTIVE VOCABULARY','<span class="strip">Find the words</span><span class="strip alt"><em>again.</em></span>','Remembering an expression later is the real test, not saving it to a list.']}[view];$('crumb').textContent=data[0];$('eyebrow').textContent=data[1];$('headline').innerHTML=data[2];$('intro').textContent=data[3];updateStats();window.scrollTo({top:0,behavior:'smooth'})}
 function renderPrompt(){$('writingTask').innerHTML='<b>'+esc(prompts[state.context].title)+'</b>'+esc(prompts[state.context].prompt);$('context').value=state.context}
 function syncDraft(){$('draft').value=state.draft;$('wordCount').textContent=wordCount(state.draft)+' words';$('draftStatus').textContent=state.draft.trim()?'DRAFT SAVED':'NOT STARTED';}
 function parseResponse(raw,text){

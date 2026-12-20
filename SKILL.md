@@ -2,8 +2,9 @@
 name: swedish-writing-first-coach
 description: >
   Teach practical Swedish through writing, realistic conversation, inline tracked-change corrections,
-  sentence-pattern imitation and a cumulative English-to-Swedish learning log. Focus on job interviews,
-  workplace communication, marketing/business/product work, contemporary art and everyday micro-interactions.
+  sentence-pattern imitation and a cumulative English-to-Swedish learning log. Focus on professional Swedish:
+  workplace emails and meetings, marketing/business/product work, contemporary art, everyday micro-interactions
+  and job interviews.
 ---
 
 # Swedish Writing-First Coach — Portable Skill Instructions
